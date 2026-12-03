@@ -496,12 +496,13 @@ def s18():
              ("lx3.jpg", "Comfort & Functionality", "수용 인원에 맞는 침실과\n욕실, 편의시설"),
              ("lx4.jpg", "Destination-worthy\nExperience", "머무는 것 자체가\n특별한 경험")]
     for i, (img, en, ko) in enumerate(items):
-        x = 120 + i * 430
-        s.image(x, 300, 400, 270, os.path.join(A, img), r=22)
-        n = s.text(x, 596, 400, en, 29, "B", INK, lead=38)
-        s.text(x, 596 + n * 38 + 14, 400, ko, 25, "R", SUB, lead=36)
+        x = 120 + i * 427
+        s.image(x, 300, 398, 270, os.path.join(A, img), r=22)
+        n = s.text(x, 596, 398, en, 29, "B", INK, lead=38)
+        s.text(x, 596 + n * 38 + 14, 398, ko, 25, "R", SUB, lead=36)
     s.rect(120, 840, 1680, 2, LINE)
     s.text(120, 868, 1680, "높은 가격이 반드시 럭셔리를 의미하지는 않습니다.", 34, "B", INK)
+    s.source("발표: 에어비앤비 숙박전략팀")
     return s
 
 # ---------------------------------------------------------------- 19 regional luxe
@@ -519,7 +520,7 @@ def s19():
     s.rect(120, 720, 1680, 2, LINE)
     s.text(120, 764, 1680, "Different destinations. Different expressions of luxury.", 34, "B", INK)
     s.text(120, 824, 1680, "지역은 달라도 경험의 완성도는 타협하지 않습니다.", 28, "R", SUB)
-    s.source("※ 한국어 설명 문구는 흐린 현장 사진에서 판독해 옮긴 것이에요")
+    s.source("발표: 에어비앤비 숙박전략팀 · ※ 한국어 설명 문구는 흐린 현장 사진에서 판독해 옮긴 것이에요")
     return s
 
 if __name__ == "__main__":

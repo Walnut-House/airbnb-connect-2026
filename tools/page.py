@@ -138,12 +138,12 @@ S.append(("18-luxe", "WHAT MAKES A HOME LUXE?", "어떤 숙소가 Luxe가 될 �
   "<p>럭셔리는 디테일에서 완성됩니다.</p>" + tbl(["기준", "뜻"], [["Purposeful Spaces", "공간의 명확한 목적과 기능"],
       ["Design Cohesiveness", "일관된 디자인과 완성도"], ["Comfort & Functionality", "수용 인원에 맞는 침실과 욕실, 편의시설"],
       ["Destination-worthy Experience", "머무는 것 자체가 특별한 경험"]])
-  + '<p class="callout">높은 가격이 반드시 럭셔리를 의미하지는 않습니다.</p>', ["19"]))
+  + '<p class="callout">높은 가격이 반드시 럭셔리를 의미하지는 않습니다.</p>' + src("발표: 에어비앤비 숙박전략팀 (18~19번)"), ["19"]))
 S.append(("19-luxe-regional", "REDEFINING LUXURY IN KOREA", "럭셔리의 모습은 지역마다 다릅니다.",
   ul(["<b>Seoul · Urban Luxury</b> — 세계적인 5성급 호텔과 경쟁할 수 있는 공간과 경험",
       "<b>Regional · Local Luxury</b> — 지역의 자연, 문화, 건축적 특색을 담은 차별화된 경험"])
   + '<p class="callout">Different destinations. Different expressions of luxury. — 지역은 달라도 경험의 완성도는 타협하지 않습니다.</p>'
-  + '<p class="note">※ 이 장은 원본 사진이 흐려서 한국어 설명 문구를 읽어 옮긴 것이에요. 글자가 일부 다를 수 있어요.</p>', ["20"]))
+  + src("발표: 에어비앤비 숙박전략팀") + '<p class="note">※ 이 장은 원본 사진이 흐려서 한국어 설명 문구를 읽어 옮긴 것이에요. 글자가 일부 다를 수 있어요.</p>', ["20"]))
 
 def a(u, t=None): return f'<a href="{u}" target="_blank" rel="noopener">{html.escape(t or u)}</a>'
 
@@ -189,7 +189,7 @@ X.append(("x1", "행사 외 참고 자료 ① Luxe", "Luxe 숙소: 기준·심�
         "<b>사람을 뽑고 있음</b> — 채용 공고에 Luxe를 '가장 빠르게 성장하는 신사업 중 하나'로 적었고, 일반 숙소를 Luxe로 끌어올리는 심사 운영팀, 투자 사업성 분석, 멕시코시티·LA·유럽 스키 지역 영업, 럭셔리 전담 지원팀을 뽑고 있어요.",
         "<b>제휴</b> — 2026년 10월 아멕스와 제휴해 100만 개 이상 숙소를 아멕스 트래블에 올리고, Luxe를 아멕스 숙박 크레딧 대상에 넣었어요.",
         "<b>정식 재출시 전망</b> — 업계지 Rental Scale-Up은 체험(2025년 5월 재출시)·호텔(2026년 여름)처럼 Luxe도 2027년쯤 정식 재출시될 것으로 봤어요. 확정된 건 아니에요.",
-        "<b>발표와 연결해 보면</b> — 발표 19번의 '서울은 5성급 호텔과 경쟁, 지역은 그 지역다운 럭셔리'라는 메시지가 이 재정비 흐름과 같은 방향이에요."])
+        "<b>발표와 연결해 보면</b> — 커넥트 2026에서 Luxe 부분(18~19번)은 에어비앤비 숙박전략팀이 직접 발표했어요. ‘높은 가격이 곧 럭셔리는 아니다’, ‘서울은 5성급 호텔과 경쟁, 지역은 그 지역다운 럭셔리’라는 메시지가 위 재정비 흐름과 같은 방향이에요. (해석) 한국에서도 Luxe 후보 숙소를 찾고 기준을 알리는 단계로 볼 수 있어요."])
   + src("출처: ") + ul([a("https://www.airbnb.com/help/article/3307", "에어비앤비 도움말 — Luxe 기준과 요건"),
         a("https://www.airbnb.com/help/article/3301", "에어비앤비 도움말 — Airbnb Luxe 호스팅"),
         a("https://www.rentalscaleup.com/airbnb-luxe-rebuild/", "Rental Scale-Up — Airbnb Is Rebuilding Luxe (2026.10.28)"),
