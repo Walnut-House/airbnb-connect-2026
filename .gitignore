@@ -1,0 +1,4 @@
+.tesseract-work/
+photos/
+.DS_Store
+__pycache__/
